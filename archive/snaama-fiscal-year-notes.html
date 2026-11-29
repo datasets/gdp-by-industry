@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta content="United Nations Statistics Divisin - Fiscal Year Notes" name="description">
+    <meta content="United Nations Statistics Division" name="author">
+    <title>Fiscal Year Notes - amaWebClient</title>
+
+    <!-- Favicon -->
+    <link href="/unsd/snaama/assets/img/favicon.ico" rel="shortcut icon">
+
+    <!-- Web Fonts -->
+    <link rel='stylesheet' type='text/css' href='//fonts.googleapis.com/css?family=Open+Sans:400,300,600&amp;subset=cyrillic,latin'>
+
+    <!-- CSS Global Compulsory -->
+    <link rel="stylesheet" href="/unsd/snaama/assets/plugins/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/unsd/snaama/assets/css/style.css">
+
+    <!-- CSS Header and Footer -->
+    <link rel="stylesheet" href="/unsd/snaama/assets/css/headers/header-default.css">
+    <link rel="stylesheet" href="/unsd/snaama/assets/css/headers/header-v1.css">
+    <link rel="stylesheet" href="/unsd/snaama/assets/css/footers/footer-default.css">
+
+    <!-- CSS Implementing Plugins -->
+    <link rel="stylesheet" href="/unsd/snaama/assets/plugins/animate.css">
+    <link href="/unsd/snaama/assets/plugins/line-icons-pro/styles.css" rel="stylesheet">
+    <link href="/unsd/snaama/assets/plugins/line-icons/line-icons.css" rel="stylesheet">
+    <link href="/unsd/snaama/assets/plugins/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/unsd/snaama/assets/plugins/sky-forms-pro/skyforms/css/sky-forms.css">
+    <link rel="stylesheet" href="/unsd/snaama/assets/plugins/sky-forms-pro/skyforms/custom/custom-sky-forms.css">
+    <link rel="stylesheet" href="/unsd/snaama/assets/plugins/reveal/reveal.css">  <!-- from http://zurb.com/playground/reveal-modal-plugin -->
+    <!-- CSS Customization -->
+    <link href="/unsd/snaama/assets/css/theme-colors/blueUN.css" rel="stylesheet">
+    <link href="/unsd/snaama/assets/css/custom.css" rel="stylesheet">
+
+    <!-- IE 9 Fallback-->
+    <!--[if IE 9]>
+      <link href="~/css/ie.css" rel="stylesheet">
+    <![endif]-->
+    <!-- GOOGLE FONTS -->
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:300,400italic,400,600,700' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Roboto+Condensed:300,300italic,400italic,700,400,300' rel='stylesheet' type='text/css'>
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <!-- Used for classification details -->
+    <link rel="stylesheet" type="text/css" href="/unsd/snaama/assets/css/Detail.css">
+    <script src="/unsd/snaama/assets/plugins/jquery/jquery-2.2.4.min.js"></script>
+
+    <script src="/unsd/snaama/assets/plugins/back-to-top.js" type="text/javascript"></script>
+    <script src="/unsd/snaama/assets/plugins/smoothScroll.js" type="text/javascript"></script>
+
+    <script src="/unsd/snaama/assets/js/app.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/unsd/snaama/assets/js/plugins/style-switcher.js"></script>
+
+    <script type="text/javascript" src="/unsd/snaama/assets/plugins/reveal/jquery.reveal.js"></script>
+    <script type="text/javascript" src="/unsd/snaama/assets/js/plugins/url-tld.min.js"></script>
+
+  <!-- Existing dual GA4 via gtag.js -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MX1L1HBMZQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MX1L1HBMZQ');  // ←  AmaWebClient Tracking ID
+    gtag('config', 'G-KBJ3WZK2G2');  // ←  UNSD Tracking ID
+    gtag('config', 'G-ZM6T0558N7');   // ← UNDESA Tracking ID
+  </script>
+
+  <!-- New global GTM container -->
+  <!-- Google Tag Manager -->
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-LQCS');</script>
+  <!-- End Google Tag Manager -->
+
+</head>
+<body class="layout">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-LQCS"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
+    <!-- WRAPPER -->
+    <div class="wrapper">
+
+        <!--=== Page Header === -->
+        <div class="header header-v1">
+
+
+    <div class="topbar-v1 margin-bottom-20 hidden-xs">
+
+        <div class="container">
+            <!-- Topbar-v1 -->
+
+
+            <div class="topbar">
+                <ul class="list-unstyled top-v1-contacts">
+                    <li>
+                        <a href="http://www.un.org/">United Nations</a>
+                    </li>
+
+                    <li>
+                        <i class="fa fa-angle-double-right"></i>
+                    </li>
+
+                    <li>
+                        <a href="http://www.un.org/desa">Department of Economic and Social Affairs</a>
+                    </li>
+
+                    <li>
+                        <i class="fa fa-angle-double-right"></i>
+                    </li>
+
+                    <li>
+                        <a href="http://unstats.un.org/unsd/">Statistics Division</a>
+                    </li>
+                    <li>
+                        <i class="fa fa-angle-double-right"></i>
+                    </li>
+
+                    <li>
+                        <a href="https://unstats.un.org/unsd/nationalaccount/">National Accounts</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- End Topbar-v1 -->
+
+        </div>
+    </div>
+
+
+
+    <!-- MAIN NAVIGATION -->
+    <div class="navbar navbar-default" role="navigation">
+        <div class="container">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+                <a class="navbar-brand" href="https://unstats.un.org/unsd/nationalaccount/">
+                    <img alt="National Accounts Main Aggregates Database" id="logo-header" height="30" src="/unsd/snaama/assets/img/logos/nae.gif">
+                </a>
+                <button class="navbar-toggle" data-target=".navbar-responsive-collapse" data-toggle="collapse" type="button">
+                    <span class="sr-only">Toggle navigation</span> <span class="fa fa-bars"></span>
+                </button>
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse navbar-responsive-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="https://unstats.un.org/unsd/nationalaccount/">Home</a></li>
+                    <li><a href="https://unstats.un.org/unsd/nationalaccount/sna.asp">SNA</a></li>
+                    <li><a href="https://unstats.un.org/unsd/nationalaccount/iswgna.asp">ISWGNA</a></li>
+                    <li><a href="https://unstats.un.org/unsd/EconStatKB/Knowledgebase.aspx">Knowledge Base</a></li>
+                    <li class="active"><a href="/unsd/snaama/index">Data</a></li>
+                    <li><a href="https://unstats.un.org/unsd/nationalaccount/tc.asp">Technical Cooperation</a></li>
+                    <li><a href="https://unstats.un.org/unsd/nationalaccount/pubs.asp">Publications</a></li>
+                    <!--<li><a href="https://unstats.un.org/unsd/nationalaccount/about.asp">About us</a></li> -->
+                    <!-- End About menu item -->
+                    <!-- Search Block >
+                    <li>
+                      <i class="search fa fa-search search-btn"></i>
+                        <div class="search-open">
+                          <div class="input-group animated fadeInDown">
+                          <input type="text" class="form-control" placeholder="Search">
+                          <span class="input-group-btn">
+                            <button class="btn-u" type="button">Go</button>
+                          </span>
+                        </div>
+                      </div>
+                    </li>
+                    < End Search Block -->
+
+                </ul>
+            </div>
+            <!--/navbar-collapse-->
+        </div>
+    </div>
+    <!-- END MAIN NAVIGATION -->
+
+</div>
+
+        <div class="container nav-2">
+            <ul class="nav nav-pills ">
+                <li><a href="/unsd/snaama/index">AMA Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Data Selection <span class="caret"></span></a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li><a href="/unsd/snaama/limited"><span class="fa fa-dot-circle-o color-green margin-right-5"></span>Limited Data Selection</a></li>
+                        <li><a href="/unsd/snaama/basic"><span class="fa fa-columns color-green margin-right-5"></span>Basic Data Selection</a></li>
+                        <li><a href="/unsd/snaama/countryprofile"><span class="fa fa-globe color-green margin-right-5"></span>Country Profile</a></li>
+                    </ul>
+                </li>
+                <li><a href="/unsd/snaama/CountryList"><span class="fa fa-list color-green margin-right-5"></span>Country List</a></li>
+                <li><a href="/unsd/snaama/downloads"><span class="fa fa-cloud-download color-green margin-right-5"></span>Downloads</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Metadata <span class="caret"></span></a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li><a href="/unsd/snaama/Metadata/"><span class="fa fa-dot-circle-o color-green margin-right-5"></span>Metadata Information</a></li>
+                        <li><a href="/unsd/snaama/Metadata/Glossary"><span class="fa fa-book color-green margin-right-5"></span>Glossary</a></li>
+                        <li><a href="/unsd/snaama/Metadata/Formulas"><span class="fa fa-calculator color-green margin-right-5"></span>Conversion and Formulas</a></li>
+                        <li><a href="/unsd/snaama/Metadata/Notes"><span class="fa fa-sticky-note color-green margin-right-5"></span>Fiscal Year Notes</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Quick Links <span class="caret"></span></a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li><a href="https://unstats.un.org/unsd/nationalaccount/"><span class="fa fa-link color-green margin-right-5"></span>National Accounts</a></li>
+                        <li><a href="https://unstats.un.org/unsd/methodology/m49/"><span class="fa fa-link color-green margin-right-5"></span>Standard country or area codes for statistical use (M49)</a></li>
+                        <li><a href="https://unstats.un.org/unsd/amaapi" id="__apiUrl"><span class="fa fa-link color-green margin-right-5"></span>AMA API</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+        </div>
+        <!-- <partial name="_CookieConsentPartial" /> -->
+        <!--=== End Page Header === -->
+        <!--=== Page body === -->
+        <div id="body" class="container body-content">
+            <!-- PAGE CONTENT SECTION -->
+            <section class="content-wrapper main-content clear-fix">
+                <div class="page-content">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-9">
+                                <breadcrumb asp-homepage-title="Home"
+                                            asp-homepage-url="/unsd/snaama/Index"
+                                            asp-bootstrap-version="V3"
+                                            asp-homepage-glyphicon="glyphicon glyphicon-home"></breadcrumb>
+                                <hgroup class="title hidden-print">
+    <h1><a href="/unsd/snaama/">Fiscal Year Notes</a></h1>
+</hgroup>
+
+                            </div>
+                            <div class="col-md-3">
+                                <small>
+                                    Latest Data Upload:
+                                    <span id="__lastUpload">
+                                        January 2026
+                                    </span>
+                                </small>
+                            </div>
+                        </div>
+                        <div class="row" id="row-main">
+                            <!-- MAIN CONTENT -->
+                            <div class="col-md-12" id="content">
+                                <div class="row">
+    <div class="col-md-12">
+        <div class="magazine-news">
+            <h5>
+                Fiscal Year Notes
+                The data for countries contained in the database relate to calendar year against which they are shown unless otherwise indicated as follows:
+            </h5>
+        </div>
+    </div>
+</div>
+<table>
+            <tr>
+                <th>
+                Fiscal year beginning 21 March of the calendar year 
+                </th>
+            </tr>
+                <tr>
+                    <td><div class="margin-left-15">Afghanistan</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Iran, Islamic Republic of</div></td>
+                </tr>
+            <tr>
+                <th>
+                Fiscal year beginning 1 April of the calendar year 
+                </th>
+            </tr>
+                <tr>
+                    <td><div class="margin-left-15">India</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Myanmar</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">New Zealand</div></td>
+                </tr>
+            <tr>
+                <th>
+                Fiscal year beginning 1 July of the calendar year 
+                </th>
+            </tr>
+                <tr>
+                    <td><div class="margin-left-15">Australia</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Sudan</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Yemen: Former Yemen Arab Republic</div></td>
+                </tr>
+            <tr>
+                <th>
+                Fiscal year ending 30 September of the calendar year 
+                </th>
+            </tr>
+                <tr>
+                    <td><div class="margin-left-15">Haiti</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Marshall Islands</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Micronesia (Federated States of)</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Palau</div></td>
+                </tr>
+            <tr>
+                <th>
+                Fiscal year ending 15 July of the calendar year 
+                </th>
+            </tr>
+                <tr>
+                    <td><div class="margin-left-15">Nepal</div></td>
+                </tr>
+            <tr>
+                <th>
+                Fiscal year ending 7 July of the calendar year 
+                </th>
+            </tr>
+                <tr>
+                    <td><div class="margin-left-15">Ethiopia</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Former Ethiopia</div></td>
+                </tr>
+            <tr>
+                <th>
+                Fiscal year ending 30 June of the calendar year 
+                </th>
+            </tr>
+                <tr>
+                    <td><div class="margin-left-15">Bangladesh</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Egypt</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Nauru</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Pakistan</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Puerto Rico</div></td>
+                </tr>
+                <tr>
+                    <td><div class="margin-left-15">Tonga</div></td>
+                </tr>
+</table>
+<div class="margin-bottom-40"></div>
+                            </div>
+                            <!-- END MAIN CONTENT -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- END PAGE CONTENT SECTION-->
+        </div>
+        <!--=== End Page body === -->
+        <!--=== Page Footer ===-->
+        <div class="footer-default">
+
+    <!--=== Footer ===-->
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-md-4 md-margin-bottom-40">
+                    <div class="headline">
+                        <h2>About</h2>
+                    </div>
+                    <p class="margin-bottom-25 md-margin-bottom-40">The National Accounts Section of the United Nations Statistics Division:</p>
+                    <p>
+                        <i class="fa fa-chevron-circle-right color-green margin-right-5"></i>Contributes to the international coordinated development and updating of the System of National Accounts (SNA).<br />
+                        <i class="fa fa-chevron-circle-right color-green margin-right-5"></i>Undertakes methodological research on issues on the research agenda of the SNA in collaboration with the Intersecretariat Working Group on National Accounts (ISWGNA)<br />
+                        <i class="fa fa-chevron-circle-right color-green margin-right-5"></i>Supports the implementation programme of the SNA by developing and updating supporting normative standards, training material and compilation guidance for the implementation of national accounts and supporting economic statistics and maintaining a knowledge base on economic statistics.<br />
+                    </p>
+                </div>
+                <!-- End About -->
+                <!-- UNSD Work Programme -->
+                <div class="col-md-4 md-margin-bottom-40">
+                    <div class="headline">
+                        <h2>&nbsp;</h2>
+                    </div>
+                    <p>
+                        <i class="fa fa-chevron-circle-right color-green margin-right-5"></i>Delivers a statistical capacity building programme for the implementation of the 2008 SNA and supporting statistics through a series of regional and interregional workshops and seminars in collaboration with the regional commissions and regional agencies and through a limited number of individual country technical assistance missions.<br />
+                        <i class="fa fa-chevron-circle-right color-green margin-right-5"></i>Collects and disseminates annual national accounts statistics from countries and provides substantive service to the Committee on Contributions of the Fifth Committee of the United Nations on technical aspects of the elements of scale methodology for assessing the contributions to the United Nations by Member States.<br />
+                        <i class="fa fa-chevron-circle-right color-green margin-right-5"></i> Publishes the outputs of the Section in various publications of UNSD.<br />
+                    </p>
+                </div>
+                <!--UNSD Work Programme-->
+                <!-- Contact -->
+                <div class="col-md-4">
+                    <!-- Disclaimer -->
+                    <div class="headline">
+                        <h2>Disclaimer</h2>
+                    </div>
+                    <p id="ama_disclaimer">The designation employed and the presentation of the material in the publication do not imply the expression of any opinion whatsoever on the part of the United Nations concerning the legal status of any country or its authorities, or the delimitations of its frontiers. The term "country" as used in this report also refers, as appropriate, to territories or areas.</p>
+                    <p>The designations of country groups are intended solely for statistical or analytical convenience and do not necessarily express a judgement about the stage reached by a particular country, territory or area in the development process. Mention of the names of firms and commercial products does not imply endorsement by the United Nations.</p>
+                    <!-- End Disclaimer -->
+                    <!-- Contact Us -->
+                    <div class="headline">
+                        <h2>Contact Us</h2>
+                    </div>
+                    <address class="md-margin-bottom-40">
+                        <ul class="list-unstyled who">
+                            <li style="color:#fff;">Attn: National Accounts Section</li>
+                            <li><a href="mailto:sna@un.org"><i class="fa fa-envelope color-green"></i>sna@un.org</a></li>
+                        </ul>
+                    </address>
+                    <!-- End Contact Us -->
+                </div>
+                <!--End Contact-->
+
+            </div>
+        </div>
+    </div>
+    <!--=== End Footer ===-->
+    <!--=== Page Copyright ===-->
+    <div class="copyright">
+        <div class="container">
+            <div class="row">
+                <div>
+                    <a href="http://www.un.org/en/aboutun/copyright/" target="_blank">&copy; 2026 United Nations</a> &nbsp;&#8226;&nbsp; <a href="http://www.un.org/en/aboutun/terms/" target="_blank">Terms of Use</a> &nbsp;&#8226;&nbsp; <a href="http://www.un.org/en/aboutun/privacy/" target="_blank">Privacy Notice</a> &nbsp;&#8226;&nbsp; <a href="http://www.un.org/en/aboutun/fraudalert/" target="_blank">Fraud Alert</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--=== End Page Copyright ===-->
+
+</div>
+        <!--=== End Footer ===-->
+
+        <!--=== End Page body === -->
+        <!-- JAVASCRIPTS -->
+        <!-- JS Global Compulsory -->
+        <script src="/unsd/snaama/assets/plugins/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+
+        <!-- JS Implementing Plugins -->
+        <script src="/unsd/snaama/assets/plugins/back-to-top.js" type="text/javascript"></script>
+        <script src="/unsd/snaama/assets/plugins/smoothScroll.js" type="text/javascript"></script>
+
+        <!-- JS Page Level -->
+
+        <script src="/unsd/snaama/assets/js/app.js" type="text/javascript"></script>
+        <script type="text/javascript" src="/unsd/snaama/assets/js/plugins/style-switcher.js"></script>
+
+        
+    </div>
+    <!-- END WRAPPER -->
+</body>
+</html>

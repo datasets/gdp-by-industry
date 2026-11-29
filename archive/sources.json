@@ -1,0 +1,72 @@
+{
+  "retrieved": "2026-11-29",
+  "latestDataUpload": "January 2026",
+  "files": [
+    {
+      "name": "Download-GDPcurrent-USD-countries.xlsx",
+      "url": "https://unstats.un.org/unsd/amaapi/api/file/2",
+      "bytes": 3061289,
+      "sha256": "7cd48f2a282539d401bdf6c824e0f0271ff3b9c4648af43ec475da25e3828716"
+    },
+    {
+      "name": "Download-GDPcurrent-USD-regions.xlsx",
+      "url": "https://unstats.un.org/unsd/amaapi/api/file/3",
+      "bytes": 442104,
+      "sha256": "149b3a740c61ef62529264142f5ca4f3c276ef7df1ac4fdc6554a304fad6a853"
+    },
+    {
+      "name": "Download-GDPconstant-USD-countries.xlsx",
+      "url": "https://unstats.un.org/unsd/amaapi/api/file/6",
+      "bytes": 3154994,
+      "sha256": "49cae967082bcbef8b2f0e8a02d755a0809405bae82bc9a7cee4b010814d9e5c"
+    },
+    {
+      "name": "Download-GDPconstant-USD-regions.xlsx",
+      "url": "https://unstats.un.org/unsd/amaapi/api/file/7",
+      "bytes": 444306,
+      "sha256": "45a5fd388b8b3179ef8768e4b1dc008549f80b6029701953db7f730a85a126e5"
+    },
+    {
+      "name": "undata-terms-of-use.html",
+      "url": "https://data.un.org/Host.aspx?Content=UNdataUse",
+      "bytes": 11778,
+      "sha256": "163fcf2e2adb367237dd75a31878a4889bdedffbcbe18534127f771c07c303b0"
+    },
+    {
+      "name": "un-terms-of-use.html",
+      "url": "https://www.un.org/en/about-us/terms-of-use",
+      "bytes": 93808,
+      "sha256": "fbc12490bbd7303cd8667375c1942aeb03b76cde00b76c6ac4c5eeddc3b9bcd8"
+    },
+    {
+      "name": "snaama-home.html",
+      "url": "https://unstats.un.org/unsd/snaama/",
+      "bytes": 29097,
+      "sha256": "d3e3d89aa6ac2bc1775418567d7c52fc08b41eb38ea005f16157a9474fbfed03"
+    },
+    {
+      "name": "snaama-downloads.html",
+      "url": "https://unstats.un.org/unsd/snaama/Downloads",
+      "bytes": 35402,
+      "sha256": "93115c2237a858057ccd2508210ab77699dbcc40afcd1c12b7b023570c4d7296"
+    },
+    {
+      "name": "snaama-fiscal-year-notes.html",
+      "url": "https://unstats.un.org/unsd/snaama/Metadata/Notes",
+      "bytes": 23938,
+      "sha256": "d623d1d3679463a1702d7aaa8313fd35b401ef981e1112e508896acc6aa26f9b"
+    },
+    {
+      "name": "snaama-formulas.html",
+      "url": "https://unstats.un.org/unsd/snaama/Metadata/Formulas",
+      "bytes": 30576,
+      "sha256": "bfc15c5deeccdb6b6b007767cc7f28f8d8042d0def4184eb012e0aba0b085cdf"
+    },
+    {
+      "name": "snaama-methodology.pdf",
+      "url": "https://unstats.un.org/unsd/snaama/assets/pdf/methodology.pdf",
+      "bytes": 404376,
+      "sha256": "c6e4236bc95518bc4782d06b76689aa668fc10b1c0c572d12aa41b19a693b2de"
+    }
+  ]
+}
