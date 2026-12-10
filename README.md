@@ -1,3 +1,7 @@
+Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.
+
+## Coverage and sources
+
 What each economy produces, by industry: gross value added in agriculture, mining and utilities, manufacturing, construction, trade, transport and other activities, with total value added and GDP, for 212 countries and areas, 8 former states and 30 UN regions, with annual observations spanning 1970–2024; coverage varies by area and activity. Values are in current US dollars, with each industry's share of total value added, and separately at constant 2020 prices. The source is the UN Statistics Division's National Accounts Main Aggregates Database (January 2026 upload, containing data through 2024), which combines the national accounts countries report to the UN with UNSD's own estimates where they do not.
 
 **Part reported, part estimated.** UNSD fills gaps in what countries report: "If a full set of official data is not reported for a specific country, estimation procedures are employed to obtain estimates for the entire time series." The download does not mark which values are estimates; UNSD's per-country metadata on its website describes the sources and methods. Dollar values are converted generally at market exchange rates, with official, UN operational or price-adjusted rates used where appropriate; UNSD warns that such conversions may not make levels fully comparable between countries.

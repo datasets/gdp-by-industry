@@ -1,7 +1,7 @@
 {
   "name": "gdp-by-industry",
-  "title": "GDP by industry: value added by economic activity by country, 1970-2024 (UN National Accounts Main Aggregates)",
-  "description": "Gross value added by ISIC activity group (agriculture; mining, manufacturing and utilities; manufacturing; construction; trade, restaurants and hotels; transport, storage and communication; other activities), total value added and GDP, for 212 countries and areas, 8 former states and 30 UN M49 regions, with annual observations spanning 1970-2024 (coverage varies by area and activity), in current US dollars with each activity's share of total value added (computed by DataHub), and at constant 2020 prices in US dollars, plus UNSD's footnotes. Source: United Nations Statistics Division, National Accounts Main Aggregates Database, January 2026 upload, containing data through 2024. Combines official national accounts with UNSD estimates where countries do not report a full set; values are converted generally at market exchange rates, with official, UN operational or price-adjusted rates used where appropriate.",
+  "title": "GDP and Value Added by Industry and Country, 1970–2024",
+  "description": "Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.",
   "status": "structured",
   "version": "2026.01.0",
   "licenses": [
