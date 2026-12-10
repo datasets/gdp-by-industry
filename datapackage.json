@@ -292,7 +292,7 @@
         "height": 320,
         "transform": [
           {
-            "filter": "datum.area_code === 1 && datum.activity === 'manufacturing'"
+            "filter": "toNumber(datum.area_code) === 1 && datum.activity === 'manufacturing'"
           }
         ],
         "mark": {
