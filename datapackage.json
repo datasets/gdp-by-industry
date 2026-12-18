@@ -282,7 +282,8 @@
   "views": [
     {
       "name": "world-manufacturing-share",
-      "title": "Manufacturing's share of world value added, 1970-2024 (current US dollars; China's manufacturing included only from 2004)",
+      "title": "Manufacturing's share of world output fell from 26% in 1970 to 16% in 2024",
+      "description": "Share of world value added, current US dollars. China's manufacturing is included only from 2004.",
       "resources": [
         "gdp-by-industry-current-usd"
       ],
