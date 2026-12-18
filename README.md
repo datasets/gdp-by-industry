@@ -1,4 +1,4 @@
-Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.
+Agriculture's share of world output has more than halved since 1970, from 9.4% to 4.3%, and manufacturing's has fallen from 26% to 16%. Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.
 
 ## Coverage and sources
 

@@ -1,7 +1,7 @@
 {
   "name": "gdp-by-industry",
   "title": "GDP and Value Added by Industry and Country, 1970–2024",
-  "description": "Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.",
+  "description": "Agriculture's share of world output has more than halved since 1970, from 9.4% to 4.3%, and manufacturing's has fallen from 26% to 16%. Annual GDP and value added by industry for every country, 1970–2024, in current and constant 2020 US dollars with industry shares, from UN National Accounts Main Aggregates.",
   "status": "structured",
   "version": "2026.01.0",
   "licenses": [
@@ -298,7 +298,7 @@
         ],
         "mark": {
           "type": "line",
-          "point": false
+          "color": "#111827"
         },
         "encoding": {
           "x": {
