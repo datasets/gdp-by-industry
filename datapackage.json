@@ -281,9 +281,9 @@
   ],
   "views": [
     {
-      "name": "world-manufacturing-share",
-      "title": "Manufacturing's share of world output fell from 26% in 1970 to 16% in 2024",
-      "description": "Share of world value added, current US dollars. China's manufacturing is included only from 2004.",
+      "name": "world-agriculture-share",
+      "title": "Agriculture's share of world output has almost halved since 1970, from 9.4% to 4.3%",
+      "description": "Share of world value added, current US dollars.",
       "resources": [
         "gdp-by-industry-current-usd"
       ],
@@ -293,7 +293,7 @@
         "height": 320,
         "transform": [
           {
-            "filter": "toNumber(datum.area_code) === 1 && datum.activity === 'manufacturing'"
+            "filter": "toNumber(datum.area_code) === 1 && datum.activity === 'agriculture'"
           }
         ],
         "mark": {
