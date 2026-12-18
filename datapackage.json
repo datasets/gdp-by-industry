@@ -282,7 +282,7 @@
   "views": [
     {
       "name": "world-agriculture-share",
-      "title": "Agriculture's share of world output has almost halved since 1970, from 9.4% to 4.3%",
+      "title": "Agriculture's share of world output has more than halved since 1970, from 9.4% to 4.3%",
       "description": "Share of world value added, current US dollars.",
       "resources": [
         "gdp-by-industry-current-usd"
