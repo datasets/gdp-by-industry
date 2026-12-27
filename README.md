@@ -1,4 +1,4 @@
-Agriculture's share of world output has more than halved since 1970, from 9.4% to 4.3%, and outside China manufacturing's has fallen from 27% to 14%. Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.
+Agriculture's share of world output has more than halved since 1970, from 9.4% to 4.3%. In the world outside China, manufacturing fell from 27% of output to 14%, and agriculture from 8.7% to 3.6%. Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.
 
 ## Coverage and sources
 
@@ -8,7 +8,7 @@ What each economy produces, by industry: gross value added in agriculture, minin
 
 ## What stands out
 
-Excluding China and Kiribati from both years, manufacturing's share of world value added fell from 26.7% in 1970 to 13.7% in 2024, measured in current US dollars. UNSD's own world total can't be compared across 2004: before then its world manufacturing figure leaves out China, whose manufacturing UNSD reports separately only from 2004 (and Kiribati before 1979), while its world total value added includes both. That mismatch puts the published share at 26.0% in 1970 and 15.7% in 2024, and makes it jump from 15.8% in 2003 to 17.3% in 2004 when China enters. Subtracting both countries' manufacturing and total value added from the world totals in both years compares the same set of economies.
+Excluding China and Kiribati from both years, manufacturing's share of world value added fell from 26.7% in 1970 to 13.7% in 2024, measured in current US dollars. On the same basis agriculture's share fell from 8.7% to 3.6%; with China included it fell from 9.4% to 4.3%. UNSD's own world total can't be compared across 2004: before then its world manufacturing figure leaves out China, whose manufacturing UNSD reports separately only from 2004 (and Kiribati before 1979), while its world total value added includes both. That mismatch puts the published share at 26.0% in 1970 and 15.7% in 2024, and makes it jump from 15.8% in 2003 to 17.3% in 2004 when China enters. Subtracting both countries' manufacturing and total value added from the world totals in both years compares the same set of economies.
 
 ## Data
 
