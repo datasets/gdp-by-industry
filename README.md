@@ -1,4 +1,4 @@
-Agriculture's share of world output has more than halved since 1970, from 9.4% to 4.3%. In the world outside China, manufacturing fell from 27% of output to 14%, and agriculture from 8.7% to 3.6%. Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.
+Agriculture's share of world output has more than halved since 1970, from 9.4% to 4.3%. Outside China, manufacturing's share has almost halved too, from 27% to 14%. Annual GDP and industry value added in current US dollars and constant 2020 prices, plus industry shares, from UN National Accounts Main Aggregates. Covers 1970–2024 with varying coverage; combines national reports and UNSD estimates.
 
 ## Coverage and sources
 
